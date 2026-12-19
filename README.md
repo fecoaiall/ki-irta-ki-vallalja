@@ -7,6 +7,7 @@ Miért veszíti el a jelentőségét, hogy egy szöveg AI-jal készült-e. Dr. S
 | Mit keresel? | Közvetlen link |
 |---|---|
 | A film (két és fél perc) | [#/film](https://fecoaiall.github.io/ki-irta-ki-vallalja/#/film) |
+| Egyetem 2035, a jövőfilm (négy és fél perc) | [#/egyetem2035](https://fecoaiall.github.io/ki-irta-ki-vallalja/#/egyetem2035) |
 | A portál bemutatója (két perc) | [#/bemutato](https://fecoaiall.github.io/ki-irta-ki-vallalja/#/bemutato) |
 | Vakteszt: ember vagy gép? | [#/vakteszt](https://fecoaiall.github.io/ki-irta-ki-vallalja/#/vakteszt) |
 | Szúrópróba-kalkulátor | [#/kalkulator](https://fecoaiall.github.io/ki-irta-ki-vallalja/#/kalkulator) |
@@ -28,6 +29,7 @@ Why it will stop mattering whether a text was made with AI. A study, a film and 
 | Looking for | Direct link |
 |---|---|
 | The film (two and a half minutes) | [#/film](https://fecoaiall.github.io/ki-irta-ki-vallalja/?lang=en#/film) |
+| University 2035, the film of the future (four and a half minutes) | [#/egyetem2035](https://fecoaiall.github.io/ki-irta-ki-vallalja/?lang=en#/egyetem2035) |
 | A tour of the portal (two minutes) | [#/bemutato](https://fecoaiall.github.io/ki-irta-ki-vallalja/?lang=en#/bemutato) |
 | Blind test: human or machine? | [#/vakteszt](https://fecoaiall.github.io/ki-irta-ki-vallalja/?lang=en#/vakteszt) |
 | Spot-check calculator | [#/kalkulator](https://fecoaiall.github.io/ki-irta-ki-vallalja/?lang=en#/kalkulator) |
